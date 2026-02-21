@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+*.user
+*.suo
+
+release/
+examples/
+
+*.Map.Gbx
+*.Replay.Gbx
+*.Ghost.Gbx
+ReplayDataExtractor.exe
